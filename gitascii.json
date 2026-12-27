@@ -12145,7 +12145,7 @@
       },
       "config": {
         "headerColor": "#ffffff",
-        "labelColor": "#d4d4d8",
+        "labelColor": "#7a15e0",
         "dotColor": "#3f3f46",
         "valueColor": "#fafafa",
         "statsValColor": "#e4e4e7",
@@ -12155,7 +12155,8 @@
         "showGists": false,
         "showEmail": true,
         "showAchievements": true,
-        "showContactSection": true
+        "showContactSection": true,
+        "textColor": "#7a15e0"
       },
       "locked": false,
       "visible": true,
@@ -12308,29 +12309,25 @@
         "height": 30
       },
       "config": {
-        "accentColor": "#ff4a4a"
+        "accentColor": "#7a15e0"
       },
       "locked": false,
       "visible": true,
       "zIndex": 7
     },
     {
-      "instanceId": "widget_6469ff43-dce8-4549-a2e9-c24595696174",
-      "widgetId": "custom-image",
-      "name": "Custom-image Widget",
+      "instanceId": "widget_08eabfd3-9ca5-4577-9911-37abd75030bd",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
       "position": {
         "x": 0,
         "y": 698
       },
       "size": {
-        "width": 88,
-        "height": 56
+        "width": 800,
+        "height": 250
       },
-      "config": {
-        "imageUrl": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Earth.gif",
-        "src": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Earth.gif",
-        "url": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Earth.gif"
-      },
+      "config": {},
       "locked": false,
       "visible": true,
       "zIndex": 8
@@ -12338,7 +12335,7 @@
   ],
   "globalStyles": {
     "backgroundColor": "#060606",
-    "textColor": "#e5e5e5",
+    "textColor": "#7a15e0",
     "accentColor": "#c5ff4a",
     "borderColor": "#252525",
     "fontFamily": "'JetBrains Mono', monospace",
@@ -12350,7 +12347,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798402825935_04ga9",
-    "updatedAt": "2026-12-27T20:20:28.392Z"
+    "revision": "rev_1798403236586_6dvq5",
+    "updatedAt": "2026-12-27T20:27:21.727Z"
   }
 }
