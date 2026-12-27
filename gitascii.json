@@ -12172,10 +12172,13 @@
       },
       "size": {
         "width": 536,
-        "height": 136
+        "height": 176
       },
       "config": {
-        "langsCount": 4
+        "langsCount": 4,
+        "langsLayout": "list",
+        "animationType": "slide-right",
+        "animationPreviewKey": 1
       },
       "locked": false,
       "visible": true,
@@ -12324,7 +12327,7 @@
         "y": 698
       },
       "size": {
-        "width": 800,
+        "width": 792,
         "height": 250
       },
       "config": {},
@@ -12342,12 +12345,13 @@
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "dark",
-    "templateStyle": "native"
+    "templateStyle": "native",
+    "transparentBackground": true
   },
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798403236586_6dvq5",
-    "updatedAt": "2026-12-27T20:27:21.727Z"
+    "revision": "rev_1798403304683_tg6pr",
+    "updatedAt": "2026-12-27T20:28:26.924Z"
   }
 }
