@@ -12315,22 +12315,21 @@
       "zIndex": 7
     },
     {
-      "instanceId": "widget_9c033ce0-26d2-4321-adb4-d7763d183227",
+      "instanceId": "widget_6469ff43-dce8-4549-a2e9-c24595696174",
       "widgetId": "custom-image",
       "name": "Custom-image Widget",
       "position": {
-        "x": 16,
-        "y": 682
+        "x": 0,
+        "y": 698
       },
       "size": {
-        "width": 800,
-        "height": 185
+        "width": 88,
+        "height": 56
       },
       "config": {
-        "sourceType": "url",
-        "imageUrl": "https://i.pinimg.com/1200x/87/d4/a3/87d4a3447a5e70ea432daf743dbe33a7.jpg",
-        "src": "https://i.pinimg.com/1200x/87/d4/a3/87d4a3447a5e70ea432daf743dbe33a7.jpg",
-        "url": "https://i.pinimg.com/1200x/87/d4/a3/87d4a3447a5e70ea432daf743dbe33a7.jpg"
+        "imageUrl": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Earth.gif",
+        "src": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Earth.gif",
+        "url": "https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Earth.gif"
       },
       "locked": false,
       "visible": true,
@@ -12351,7 +12350,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798402671866_iy8fz",
-    "updatedAt": "2026-12-27T20:17:54.343Z"
+    "revision": "rev_1798402825935_04ga9",
+    "updatedAt": "2026-12-27T20:20:28.392Z"
   }
 }
