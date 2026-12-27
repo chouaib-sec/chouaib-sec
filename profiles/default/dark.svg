@@ -634,7 +634,7 @@
     </g>
   
 
-    <g transform="translate(544, 402)" id="widget-widget_1798399918881_5">
+    <g transform="translate(544, 426)" id="widget-widget_1798399918881_5">
 
       
       
@@ -648,7 +648,7 @@
     </g>
   
 
-    <g transform="translate(0, 562)" id="widget-widget_5d7cf5d5-c98c-43ad-b89e-c74dd2f4ac38">
+    <g transform="translate(0, 586)" id="widget-widget_5d7cf5d5-c98c-43ad-b89e-c74dd2f4ac38">
 
       
       
@@ -690,7 +690,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="800" height="30" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="800" height="30" fill="transparent" stroke="#252525" stroke-width="1" rx="0" />
       
       <line x1="0" y1="15" x2="800" y2="15" stroke="#7a15e0" stroke-width="4" />
   
